@@ -4,84 +4,56 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Text Message Opt-In – DTLA RENTALS</title>
+<meta name="description" content="How current DTLA RENTALS tenants and guests opt in to text messages: lease/move-in form checkbox or reply START.">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 <header>
 <p class="brand">DTLA RENTALS</p>
-<p class="legal">DTLA Rentals LLC &middot; Los Angeles, California</p>
+<p class="legal">DTLA Rentals LLC &middot; Residential &amp; short-term rentals in Los Angeles, California</p>
 <nav><a href="index.html">Home</a> <a href="sms-opt-in.html">Text Message Opt-In</a> <a href="sms-terms.html">SMS Terms</a> <a href="privacy.html">Privacy Policy</a></nav>
 </header>
 
 <h1>Text Message Opt-In</h1>
-<p><em>DTLA RENTALS (DTLA Rentals LLC) &middot; Tenant &amp; Guest Notices &middot; Last updated: November 30, 2026</em></p>
-<p>DTLA RENTALS sends customer-care text messages only to tenants and guests who give express consent. Consent is collected in one of the ways below, before any message is sent, and is never a condition of renting.</p>
+<p><em>DTLA RENTALS (DTLA Rentals LLC) &middot; Tenant &amp; Guest Notices &middot; Last updated: December 1, 2026</em></p>
+<p>DTLA RENTALS sends customer-care text messages only to <strong>current tenants and guests of DTLA RENTALS</strong> who give express consent. Consent is collected in one of the two ways below, before any message is sent, and is never a condition of renting. This page shows the exact consent language so you can read it before you agree. <strong>This website does not collect phone numbers online</strong>; consent is given on your lease or move-in form, or by texting START.</p>
 
-<h2>1. Lease or rental agreement checkbox</h2>
-<p>Every DTLA RENTALS lease and rental agreement includes the following section. The consent box is left unchecked. The tenant or guest checks it only if they want texts, enters their mobile number, and signs and dates the agreement. Signed agreements are kept on file as the record of consent.</p>
-<div class="box" id="lease-consent">
+<h2>What you will receive</h2>
+<ul>
+<li>Rent and payment reminders and receipts</li>
+<li>Maintenance scheduling and repair updates</li>
+<li>Check-in, move-in, and move-out details</li>
+<li>Building and property notices (for example, a water shut-off)</li>
+<li>Replies to questions you send us</li>
+</ul>
+<p>We do not send marketing or promotional messages. Message frequency varies (usually 2&ndash;8 messages per month). Message and data rates may apply. Reply <strong>HELP</strong> for help and <strong>STOP</strong> to opt out at any time.</p>
+
+<h2>Option 1: Lease, rental agreement, or move-in / check-in form checkbox</h2>
+<p>Every DTLA RENTALS lease, rental agreement, and move-in / check-in form includes the following section. The consent box is left unchecked. The tenant or guest checks it only if they want texts, enters their mobile number, and signs and dates the form. The signed form is kept on file as the record of consent.</p>
+<div class="box">
 <p><strong>SMS Text Message Consent – DTLA RENTALS (DTLA Rentals LLC)</strong></p>
 <p>Mobile number: ______________________</p>
 <label>&#9744; <strong>Yes, I agree to receive text messages from DTLA RENTALS (DTLA Rentals LLC)</strong> at the mobile number above about my rental: rent and payment reminders and receipts, maintenance scheduling, check-in, move-in and move-out details, property notices, and replies to my questions. No marketing.</label>
-<p class="small">Message frequency varies (usually 2–8 msgs/month). Message and data rates may apply. Reply <strong>HELP</strong> for help, <strong>STOP</strong> to opt out at any time. Consent is not a condition of renting. SMS Terms: https://primerentalsla.github.io/dtla-rentals-sms/sms-terms.html &middot; Privacy Policy: https://primerentalsla.github.io/dtla-rentals-sms/privacy.html</p>
+<p class="small">Message frequency varies (usually 2&ndash;8 msgs/month). Msg &amp; data rates may apply. Reply <strong>HELP</strong> for help, <strong>STOP</strong> to opt out at any time. Consent is not a condition of renting. No mobile information is shared with third parties for marketing. SMS Terms: https://primerentalsla.github.io/dtla-rentals-sms/sms-terms.html &middot; Privacy Policy: https://primerentalsla.github.io/dtla-rentals-sms/privacy.html</p>
 <p>Tenant/Guest signature: ______________________ &nbsp; Date: ___________</p>
 </div>
 
-<h2>2. Website opt-in form</h2>
-<p>Current tenants and guests may also opt in on this page. The messaging-consent box and the privacy/terms box are separate and are not pre-checked.</p>
-<form id="sms-opt-in" class="form box" action="#sms-opt-in" method="get">
-<p><strong>Sign up for DTLA RENTALS tenant and guest text notices</strong></p>
-<label for="name">Name</label>
-<input id="name" name="name" type="text" autocomplete="name" required>
-<label for="mobile">Mobile number</label>
-<input id="mobile" name="mobile" type="tel" autocomplete="tel" required>
-<label for="unit">Property or unit (optional)</label>
-<input id="unit" name="unit" type="text">
-<p class="small">I want to receive customer-care text messages from <strong>DTLA RENTALS (DTLA Rentals LLC)</strong> at the mobile number above about my rental: rent and payment reminders and receipts, maintenance scheduling, check-in, move-in and move-out details, property notices, and replies to my questions. No marketing. Message frequency varies (usually 2–8 messages per month). Message and data rates may apply. Reply <strong>HELP</strong> for help, <strong>STOP</strong> to opt out. Consent is not a condition of renting. <a href="sms-terms.html">SMS Terms</a> &middot; <a href="privacy.html">Privacy Policy</a></p>
-<label><input id="consent" name="consent" type="checkbox" value="yes" required> <strong>Yes, I agree to receive these text messages from DTLA RENTALS.</strong></label>
-<label><input id="policies" name="policies" type="checkbox" value="yes" required> I have read the <a href="sms-terms.html">SMS Terms</a> and <a href="privacy.html">Privacy Policy</a>.</label>
-<button type="submit">Yes, sign me up</button>
-</form>
-<div id="opt-in-ok" class="ok" role="status">Thank you. DTLA RENTALS will record your consent and send a confirmation text from (626) 427-6350. Message frequency varies. Message and data rates may apply. Reply HELP for help, STOP to cancel.</div>
-<script>
-(function(){
-  var form = document.getElementById("sms-opt-in");
-  var ok = document.getElementById("opt-in-ok");
-  if (!form) return;
-  form.addEventListener("submit", function(e){
-    e.preventDefault();
-    if (!document.getElementById("consent").checked || !document.getElementById("policies").checked) return;
-    form.style.display = "none";
-    ok.style.display = "block";
-    ok.scrollIntoView({behavior:"smooth", block:"center"});
-  });
-})();
-</script>
-<p class="small">If you submit this form, DTLA RENTALS records your name, mobile number, and consent and sends the confirmation text below. For a same-day signup, you may also text START to (626) 427-6350 or tell us at move-in.</p>
-
-<h2>3. Verbal consent at move-in or check-in</h2>
-<p>If a tenant or guest prefers to opt in in person or by phone, a DTLA RENTALS team member reads this script and records the date, time, mobile number, and yes/no answer in the tenant or guest file:</p>
-<div class="box">
-<p>"May DTLA RENTALS, which is DTLA Rentals LLC, text you at [mobile number] about your rental — rent reminders and receipts, maintenance, check-in and move-out details, and property notices? We do not send marketing. Message frequency varies, usually 2 to 8 messages a month. Message and data rates may apply. Reply HELP for help or STOP to opt out at any time. Our SMS Terms and Privacy Policy are at https://primerentalsla.github.io/dtla-rentals-sms/. Consent is not required to rent. Do you agree, yes or no?"</p>
-<p>If the answer is yes: "Thank you. You will get a confirmation text from DTLA RENTALS now."</p>
-</div>
-
-<h2>4. Text START to (626) 427-6350</h2>
-<p>A current tenant or guest may text <strong>START</strong> to (626) 427-6350 to opt in or to opt back in after a STOP.</p>
+<h2>Option 2: Text START to (626) 427-6350</h2>
+<p>A current tenant or guest of DTLA RENTALS may text <strong>START</strong> to (626) 427-6350 to opt in, or to opt back in after a STOP. We immediately reply with the confirmation message below.</p>
 
 <h2>Confirmation message (sent after every opt-in)</h2>
 <div class="box">
-<p>DTLA Rentals: You're subscribed to tenant and guest notices from DTLA RENTALS (rent, maintenance, check-in, and property updates). Msg frequency varies. Msg &amp; data rates may apply. Reply HELP for help, STOP to opt out. Terms: https://primerentalsla.github.io/dtla-rentals-sms/sms-terms.html</p>
+<p>DTLA Rentals: You're subscribed to rent, maintenance &amp; check-in text notices from DTLA Rentals. Msg freq varies. Msg &amp; data rates may apply. Reply HELP for help, STOP to opt out. Terms: https://primerentalsla.github.io/dtla-rentals-sms/sms-terms.html</p>
 </div>
 
-<h2>Opting out</h2>
+<h2>Opting out and help</h2>
 <p>Reply <strong>STOP</strong> at any time. You will receive one confirmation message and no further texts. Reply <strong>HELP</strong> or call (626) 427-6350 for help. Reply <strong>START</strong> to opt back in.</p>
-<p>We do not sell or share your SMS opt-in data or personal information with third parties for marketing purposes. See our <a href="sms-terms.html">SMS Terms</a> and <a href="privacy.html">Privacy Policy</a>.</p>
+<p>We do not sell or share your mobile information or SMS opt-in data with third parties or affiliates for marketing or promotional purposes. See our <a href="sms-terms.html">SMS Terms</a> and <a href="privacy.html">Privacy Policy</a>.</p>
 
 <footer>
-<p>DTLA RENTALS is the public brand of DTLA Rentals LLC, which owns and manages residential and short-term rentals in Los Angeles, California.</p>
+<p><strong>DTLA RENTALS</strong> is the public brand of DTLA Rentals LLC, which owns and manages residential rooms, units, and short- and mid-term rentals in Los Angeles, California. This website exists to describe the DTLA RENTALS tenant and guest text-message program.</p>
 <p>Phone/text: (626) 427-6350</p>
-<p><a href="sms-opt-in.html">Text Message Opt-In</a> &middot; <a href="sms-terms.html">SMS Terms</a> &middot; <a href="privacy.html">Privacy Policy</a></p>
+<p><a href="index.html">Home</a> &middot; <a href="sms-opt-in.html">Text Message Opt-In</a> &middot; <a href="sms-terms.html">SMS Terms</a> &middot; <a href="privacy.html">Privacy Policy</a></p>
 </footer>
 </body>
 </html>
